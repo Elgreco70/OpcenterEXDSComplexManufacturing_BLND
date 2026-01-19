@@ -1,0 +1,60 @@
+
+.exds-add-documents-import-button {
+  
+   .file-uploader {
+     width:32px;
+     padding-left:4px;
+
+    .custom-icon {
+      width:32px;
+      img {
+         height: 24px;
+         width: 24px;
+      }
+    }
+      &:hover,
+      &:focus,
+      &:active {
+        background-color: $btn-default-bg-hover;
+        border-color: $brand-default;
+        color: $brand-default;
+      }
+      &:active,
+      &.active {
+      background-color: $btn-default-bg-active;
+      box-shadow: none;
+     }
+    }
+  }
+
+  .add-documents-document-emtpy {
+    padding-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    .documentEmptyData {
+    height: 192px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: .35;    
+    }
+  }
+
+
+  .add-documents-drop-down-list {    
+    .form-control {
+       padding: 0px;
+       min-height: 32px;
+     }
+
+     .mx-dataview .mx-name-dataView2 .form-horizontal{
+      padding: 25px;
+    }
+  }  
+    
+.add-documents-gallery-container {
+  .widget-gallery-items {
+        max-height: calc(100vh - 300px) !important;
+    }
+}  

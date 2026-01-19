@@ -1,0 +1,265 @@
+
+.exds-operationList-page {
+    > .mx-dataview-content {
+        overflow: hidden !important;
+    }
+    .exds-operationList-page-content {
+        .exds-operationList-container .exds-graph-container {
+            height: 30vh;
+        }
+        .widget-gallery {
+            min-height: calc(100vh - (30vh + 125px)); 
+
+            .widget-gallery-content.infinite-loading {
+                max-height: calc(100vh - (30vh + 175px)) !important;
+            }
+        }
+        .exfn-data-grid {
+            height: calc(100vh - (30vh + 175px)); 
+            .widget-datagrid-content.infinite-loading {
+                max-height: calc(100vh - (30vh + 175px)) !important;
+            }       
+        }
+    }
+}
+
+.exds-operationList-container {
+    > div.row {
+        > div.col {
+            padding-right: 3px;
+            padding-left: 3px;
+        }
+    } 
+    .landing-empty-data-container {
+        height: auto;
+        width: 100%;
+        text-align: center;
+        padding-top: calc(50vh - 150px);
+        p {
+            margin-top: 4px;
+            font-size: 17.3px;
+            color: #6E6E6E;
+            font-style: italic;
+        }
+        img {
+            height: 96px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 1;
+        }
+    }
+}
+
+.additional-graph-command-bar {
+    position: absolute;
+    right: 0;
+    margin-top: calc(-30vh + 38px);
+    float: right;
+    button {
+        height: 40px;
+        border: none;
+        box-shadow: none;
+        font-size: 12px;
+        font-weight: 400;
+        color: #464646;
+        z-index: 2;
+        &:hover {
+            background-color: #daecf0;
+            color: #464646;
+        }
+        &:focus {
+            background-color: transparent;
+            color: #464646;
+        }
+        img {
+            padding-right: 6px;
+            height: 24px;
+        }
+        span {
+            padding: 0;
+            font-size: 12px;
+            margin: 3px 0 0 4px;
+            font-weight: 400;
+        }
+    }
+    &.disabled {
+        button {
+            filter: invert(69%) sepia(3%) saturate(7%) hue-rotate(318deg) brightness(99%) contrast(92%);
+            pointer-events: none;
+            cursor: default;
+        }
+    }
+}
+
+.exfn-tile-container {
+    padding: 12px;
+    .exds-operationList-tile-header {
+        width: 195px;
+        height: 20px;
+        line-height: 18px;
+        h5 {
+            height: 20px;
+            font-size: $exds-medium-font-size;
+            line-height: $exds-medium-line-height;
+        }
+        p {
+            height: 20px;
+            font-size: $exds-normal-font-size; 
+            line-height: $exds-normal-line-height; 
+        }
+        h5, p {
+            margin: 0;
+            white-space: nowrap;
+            word-break: break-all;
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+        &.no-action-button {
+            width: 228px;
+        }
+        &.landing {
+            height: 40px;
+            overflow: hidden;
+            h5 {
+                height: 40px;
+                white-space: normal;
+                word-break: break-all;
+            }
+        }
+        &.terminal {
+            height: auto;
+            min-height: 20px;
+            max-height: 40px;
+            overflow: hidden;
+            h5 {
+                height: auto;
+                min-height: 20px;
+                max-height: 40px;
+                white-space: normal;
+                word-break: break-all;
+            }
+        }
+    }
+    .exds-operationList-details-tile-header {
+        width: 195px;
+        height: 20px;
+        line-height: 20px;
+        p {
+            height: 20px;
+            margin-bottom: 2px;
+            font-size: $exds-normal-font-size; 
+            line-height: $exds-normal-line-height; 
+        }
+        .break-spaces {
+            white-space: nowrap;
+            word-break: break-all;
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+        &.no-action-button {
+            width: 228px;
+        }
+    }
+    .exfn-tile-buttons {
+        width: 48px;
+        a {
+            padding: 6px 6px 6px 18px;
+        }
+    }
+    .exds-operationList-description {
+        width: 100%;
+        margin-top: 4px;
+        overflow: hidden;
+        p {
+            height: auto;
+            max-height: 36px;
+            margin: 0;
+            font-size: $exds-normal-font-size; 
+            line-height: $exds-normal-line-height; 
+            word-break: break-word;
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+    }
+    .exds-operationList-tile-properties {
+        width: 288px;
+        margin-top: 4px;
+        overflow: hidden;
+        > div {
+            display: flex;
+            span {
+                font-size: $exds-normal-font-size; 
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: #1e1e1e;
+                font-weight: 600;
+                padding-left: 6px;
+            }
+        }
+        p {
+            height: 18px;
+            color: #464646;
+            margin-bottom: 2px;
+            font-size: $exds-normal-font-size; 
+            line-height: $exds-normal-line-height; 
+        }
+    }
+    .exds-operationList-indicators {
+        display: flex;
+        width: 248px;
+        margin-top: 6px;
+        margin-bottom: 0;
+        min-height: 24px;
+        > div.mx-image-viewer {
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+            img {
+                height: 24px;
+                width: 24px;
+            }
+        }
+    }
+}
+
+.exds-operationList-commandBar-container {   
+    margin-bottom: 6px; 
+    box-shadow: 0px 3px 6px rgb(0 0 0 / 30%);
+
+    p {
+        margin: 0px;
+        padding-top: 12px;
+    }
+}
+
+.exds-operationList-commandBar { 
+    display: flex;
+    height: 40px;
+    align-items: center;
+    justify-items: center;
+
+    &:nth-child(n+1) {
+        padding-left: 12px;
+        border: none;
+    }
+    .mx-link {
+        padding: 3px 20px;
+    }
+    .mx-button, .btn-sort {
+        font-size: 16px;
+        height: 30px;
+        padding: 4px 8px;
+    }  
+    img {
+        height: 24px;
+        width: 24px;
+    }
+    .dropdown-triggerer-wrapper {
+        input {
+            height: $exds-operationList-contextBar-height;
+            font-size: $exds-normal-font-size;
+            line-height: $exds-normal-line-height;
+        }
+    }
+}

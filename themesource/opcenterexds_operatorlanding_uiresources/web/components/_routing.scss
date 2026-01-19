@@ -1,0 +1,206 @@
+
+.exds-graph-container {
+    height: 100%;
+    * {
+        font-size: $exds-normal-font-size;
+        font-weight: $exds-semibold;
+    }
+    .d-graph__controls {
+        margin-bottom: 2px;
+        padding-left: 0px;
+    }
+    .d-graph__node > div{
+        display: grid;
+        user-select: none;
+    }
+    .d-graph__node > div {
+        grid-template-columns: 24px 1fr 24px;
+        column-gap: 4px;
+        grid-template-rows: 1fr;
+        justify-items: center;
+        padding: 6px;
+        
+        .icon-container, .indicator-container, .item-details-container {
+            display: flex;
+            height: 100%;
+            width: 100%;
+            min-width: 0;
+        }
+        .indicator-container {
+            img {
+                @include indicator-icon;
+            }
+        }
+        .icon-container {
+            flex-direction: column;  
+            justify-content: space-between;
+            
+            .type-icon img {
+                @include type-icon;
+            }
+            img {
+               @include indicator-icon;
+            }
+        }
+        .item-details-container span {
+            align-self: center;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            word-break: break-word;
+            text-overflow: ellipsis;
+        }
+        .indicator-container {
+            flex-direction: column-reverse;
+            .indicators {
+                align-self: end;
+            }
+        }
+    }
+    
+    .d-graph__container{
+        max-height: calc(100% - 70px);
+        overflow-y: auto;
+    }
+    .d-graph__node:not(.parent-entity){
+        cursor: default;
+    }
+    .d-graph__node.navigable-entity > div:hover{
+        background-color: #CDE6EB;
+    }
+    .d-graph__node.navigable-entity > div:has(.node-graph-container .node-selected){
+        background-color: #CDE6EB;
+    }
+    .external-dependency {
+        stroke-dasharray: 4;
+    }
+    .preferred-dependency {
+        filter: drop-shadow(2px 0px 6px #005f87);
+        stroke-width: 2.5px;
+    }
+    .no-data-container {
+        height: auto;
+        width: 100%;
+        margin-top: calc(15vh - 75px);
+        text-align: center;
+        p {
+            margin-top: 12px;
+            font-size: 17.3px;
+            color: #6E6E6E;
+            font-weight: 400;
+            font-style: italic;
+        }
+        img {
+            height: 48px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 1;
+        }
+    }
+    &.no-data {
+        button {
+            filter: invert(69%) sepia(3%) saturate(7%) hue-rotate(318deg) brightness(99%) contrast(92%);
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+    }
+    .d-graph__no-data {
+        display: none;
+    }
+    &:has(.d-graph__container) {
+        .no-data-container {
+            display: none;
+        }
+    }
+}
+
+.routing-dialog {
+    height: 80vh;
+    width: 80vw;
+    .info-section {
+        display: flex;
+        width: 100%;
+        height: 32px;
+        padding-left: 12px;
+        background: $exds-information-bar-background-color 0% 0% no-repeat padding-box;
+        border: 1px solid $exds-information-bar-border-color;
+        border-radius: 2px;
+        h5 {
+            padding-top: 6px;
+            font-size: $exds-normal-font-size;
+            line-height: $exds-normal-line-height;
+        }
+        span {
+            font-size: $exds-normal-font-size;
+            padding-top: 6px;
+            padding-left: 6px;
+        }
+    }
+    .modal-body {
+        height: calc(100% - 48px);
+        > div {
+            height: 100%;
+        }
+    }
+    &.exfn-sidePanel.modal-dialog {
+        .mx-dataview.routing-container-data-view {
+            height: 100%;
+            margin: 0px 4px;
+            > .mx-dataview-content {
+                height: calc(100% - 84px);
+                overflow-y: auto;
+                padding: 4px;
+            }    
+            > .mx-dataview-controls {
+                height: 72px;
+                padding: 16px 16px 8px 16px;
+                .mx-dataview-content {
+                    display: flex;
+                    flex-direction: row-reverse;
+                    justify-content: flex-start;
+                    button {
+                        height: 32px;
+                        width: 80px;
+                        padding: 3px;
+                        font-size: $exfn-medium-font-size;
+                    }
+                }
+            }
+        }
+    }
+
+    &.exfn-sidePanel.modal-dialog .mx-placeholder > .mx-dataview > .mx-dataview-content {
+        padding: 4px;
+    }
+    .exds-graph-container {
+        margin: 0px 8px;
+    }
+    .node-graph-container  {
+        width: 0;
+        height: 0;
+    }
+    .additional-graph-command-bar { 
+        margin-top: calc(-100vh + 95px + 38px);
+        button {
+            margin-right: 8px;
+        }
+    }
+    &.fullscreen {
+        height: auto;
+        width: auto;
+        .modal-header {
+            display: none;
+        }
+        .canvas-container .mx-scrollcontainer-wrapper > .mx-placeholder > div > .mx-dataview.routing-container-data-view {
+            padding: 8px;
+        }
+        .routing-container-data-view { 
+            margin: 0;
+        }
+        .exds-graph-container {
+            height: calc(100vh - 95px);
+            margin: 0;
+        }
+    }
+}

@@ -1,0 +1,113 @@
+$SiemensBlue13: #3296B9;
+$AppTitleColor: #ffffff;
+
+/* -------------------- Text Font --------------------*/
+
+//from scale -1 Normal scale 0
+$exds-small-font-size: 10px; 
+$exds-small-line-height: 13px; 
+$exds-normal-font-size: 12px; 
+$exds-normal-line-height: 16px; 
+$exds-medium-font-size: 14.4px; 
+$exds-medium-line-height: 19px; 
+$exds-large-font-size: 17.28px; 
+$exds-large-line-height: 23px; 
+$exds-xlarge-font-size: 20.74px; 
+$exds-xlarge-line-height: 27px; 
+$exds-xxlarge-font-size: 24.88px; 
+$exds-xxlarge-line-height: 33px; 
+
+$exds-semibold: 600;
+
+/* -------------------- Operation List --------------------*/
+$exds-operationList-contextBar-height: 30px;
+$exds-operationList-contextBar-search-height: 30px;
+
+/* -------------------- Operation Container --------------------*/
+$exds-operationContainer-value-color: #464646;
+$exds-operationContainer-container-shadow-color: rgb(0 0 0 / 30%);
+$exds-operationContainer-background-color: #FFFFFF;
+$exds-operationContainer-border-color: #DCDCDC;
+$exds-operationContainer-link-value-color: #197FA2;
+$exds-operationContainer-label-color: #464646;
+$exds-operationContainer-container-height: 40px;
+$exds-operationContainer-footer-height: 48px;
+$exds-operationContainer-completed-color: #EDFBF5;
+$exds-operationContainer-failed-color: #fbeeed;
+$exds-verticalCommandBar-label-font-size: 12px; 
+$exds-verticalCommandBar-value-font-weight: 400;
+$exds-verticalCommandBar-label-color: #464646;
+$exds-specification-completed-background-color: #edfbf5;
+$exds-specification-completed-border-color: #0a9b00;
+$exds-specification-partial-background-color: #fff7cd;
+$exds-specification-partial-border-color: #ffb900;
+$exds-specification-initil-background-color: #ffffff;
+$exds-specification-initial-border-color: #55a0b9;
+$exds-specification-border-thickness: 6px;
+
+/* -------------------- Non Conformance --------------------*/
+$exds-information-bar-background-color: #E3FAFF;
+$exds-information-bar-border-color: #66C8DE;
+$exds-information-bar-title-color: #005F87;
+$exds-information-bar-text-color: #464646;
+$exds-information-bar-warning-background-color: #FFF7CD;
+$exds-information-bar-warning-border-color: #FFC328;
+$exds-information-bar-warning-title-color: #DC6914;
+
+/* ---------------------- Input --------------------------------*/
+$exfn-input-focus-border-color: #3296B9;
+$exfn-input-hover-border-color: #8C8C8C;
+
+/* ---------------------- mixins --------------------------------*/
+@mixin type-icon {
+    height: 24px;
+    width: 24px;
+}
+@mixin indicator-icon {
+    height: 16px;
+    width: 16px;
+}
+@mixin widget-accordion-group-section {
+    section.widget-accordion-group {
+        border: none;
+        > header.widget-accordion-group-header {
+            > div.widget-accordion-group-header-button { 
+                padding: 0;
+                .accordion-header-content {
+                    .row {
+                        > div {
+                            padding-right: 0;
+                        }
+                        .cmd-button-container {
+                            text-align: right;
+                            padding: 0;
+                            > img {
+                                margin-right: 16px;
+                                margin-top: 8px;
+                            }
+                        }
+                    }
+                } 
+                &.widget-accordion-group-header-button-icon-left img.widget-accordion-group-header-button-icon { 
+                    width: 16px;
+                    height: 16px;
+                    margin: 8px 0 8px 10px;
+                }           
+            }           
+        }
+        > .widget-accordion-group-content-wrapper > .widget-accordion-group-content {
+            padding: 0;
+        }
+        &.widget-accordion-group-collapsed {
+            min-height: $exds-operationContainer-container-height;
+        }
+    }
+}
+
+/* -------------------- Material Container Color --------------------*/
+$border-color-material-notconsumed: #55a0b9;
+$background-color-material-totallyconsumed: #edfbf5;
+$border-color-material-totallyconsumed: #0a9b00;
+$background-color-material-partiallyconsumed: #fff7cd;
+$border-color-material-partiallyconsumed: #ffb900;
+$border-material-thickness: 6px;

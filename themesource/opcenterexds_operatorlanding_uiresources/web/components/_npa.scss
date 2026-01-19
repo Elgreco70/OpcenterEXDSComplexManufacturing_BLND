@@ -1,0 +1,11 @@
+.npaPanelStart {
+   .widget-gallery-items {
+        max-height: calc(100vh - 550px) !important;
+    }
+}
+
+.npaPanelComplete {
+   .widget-gallery-items {
+        max-height: calc(100vh - 300px) !important;
+    }
+}

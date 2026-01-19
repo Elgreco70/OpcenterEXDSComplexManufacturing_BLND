@@ -1,0 +1,122 @@
+.exds-quality-inspection {
+  canvas {
+    width: 100%;
+  }
+  .form-horizontal {
+    .form-group {
+      display: flex;
+      flex-direction: row;
+
+      & > div[class*="col-"] {
+        flex-wrap: unset ! important;
+      }
+    }
+  }
+  .exds-visual-inspection-container {
+    > div.row {
+      &:has(.spc-chart) {
+        flex-direction: column;
+      }
+      > div.col-lg  > div { 
+        max-height: 100%;
+      }
+    } 
+  }
+  .nested-accordion-content {
+    padding-left: 12px;
+    padding-right: 8px;
+  }
+  .exds-visual-inspection-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .mx-name-switchContainer {
+    height: 40px;
+    span {
+      padding-top: 4px;
+    }
+  }
+  .widget-switch {
+        height: 32px;
+        width: 56px;
+        margin: 3px 0;
+        padding: 0 2px;
+        border: 2px solid transparent;
+        cursor: pointer;
+        
+        .widget-switch-btn-wrapper
+        {
+            height: 24px;
+            width: 48px;
+            margin-top: 1px;
+            .widget-switch-btn
+            {
+                height: 20px;
+                width: 20px;
+            }        
+        }
+
+        .widget-switch-btn-wrapper.checked {
+            background-color: rgb(35, 135, 170);
+            border-color: rgb(35, 135, 170);
+            box-shadow: rgb(35, 135, 170) 0 0 0 16px inset;
+        }
+
+        .widget-switch-btn-wrapper.un-checked {
+            background-color: rgb(120, 120, 120);
+            border-color: rgb(120, 120, 120);
+            box-shadow: rgb(120, 120, 120) 0 0 0 0 inset;
+        }
+
+        .widget-switch-btn.right
+        {
+            left: 24px;
+        }
+
+        .widget-switch-btn.left {
+            left: 2px;
+        }
+
+        .widget-switch-btn-wrapper:focus {
+            outline: 0;
+        }
+    }
+}
+
+.exds-quality-inspection-dialog {
+  .exds-operationContainer-buttons {
+      height: 32px;
+      width: 32px;
+      margin: 4px 8px 4px 4px;
+      padding: 0px;
+
+      img {
+          width: 24px;
+          height: 24px;
+          margin-bottom: 2px;
+          filter: none;
+      }
+  }
+  .exfn-tile-container {
+    height: 110px;
+  }
+  .back-button-container {
+    height: 40px;
+  }
+  .widget-gallery {
+    .widget-gallery-items {
+      max-height: 500px !important;
+    }
+  }
+}
+
+.exfn-content-canvas:has(.layout-grid-column-operationList.collapsed) {
+  .column-code {
+    display:block;
+  }
+}
+.exfn-content-canvas:has(.layout-grid-column-documentViewer.hide) {
+  .column-code {
+    display:block;
+  }
+}

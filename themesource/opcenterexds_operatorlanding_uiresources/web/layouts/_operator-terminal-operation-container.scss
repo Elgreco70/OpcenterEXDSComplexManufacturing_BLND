@@ -1,0 +1,417 @@
+@import "../_custom-variables.scss";
+
+.layout-grid-column-operationContainer {
+     max-width: calc(100% - 329px);
+     height: calc(100vh - 100px);
+     overflow-y: auto;
+
+     &.expanded {
+         max-width: 100% !important;
+     }
+
+    .widget-gallery-footer {
+        display: none;
+    }
+
+    .exds-operationContainer-buttons {
+        img[src*='cmdAdd24.svg'] {
+            margin-left: 1px;
+            margin-bottom: 1px;
+        }
+    }
+    
+    .exds-step-container {
+        padding-left: 0;
+    }
+}
+
+.exds-operationDetails-container {
+    .widget-gallery-items {
+        padding: 8px;
+    }
+    > .widget-gallery-content.infinite-loading {
+        overflow: visible;
+    }
+}
+
+.exds-operationContainer-column-container {
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    > div.mx-layoutgrid {
+        flex: 1;
+    }
+}
+
+@mixin exds-operationContainer-value {
+    color: $exds-operationContainer-value-color;
+    font-size: $exds-normal-font-size;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    height: 100%;
+    align-items: center;
+    padding-left: 4px;
+    font-weight: $exds-semibold;
+    font-family: "Segoe UI Semibold", "Open Sans", Verdana, Arial, Helvetica, sans-serif;
+}
+
+.exds-operationContainer-value {
+    @include exds-operationContainer-value;
+}
+
+a.exds-operationContainer-value {
+    @include exds-operationContainer-value;
+    color: $exds-operationContainer-link-value-color;
+    padding: 0;
+}
+
+.exds-operationContainer-label {
+    color: $exds-operationContainer-label-color;
+    text-decoration: none;
+    font-family: "Segoe UI", "Open Sans", Verdana, Arial, Helvetica, sans-serif;
+    font-size: $exds-normal-font-size;
+    font-style: normal;
+    font-weight: 400;
+    height: 100%;
+    padding-left: 16px;
+}
+
+.exds-operationContainer-accordion {
+    background: $exds-operationContainer-background-color;
+    padding: 0;
+    border: 1px solid $exds-operationContainer-border-color;
+    line-height: $exds-normal-line-height;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    border-radius: 0.1875rem;
+
+    @include widget-accordion-group-section;
+
+    .exds-OperationStep-header {
+        display: flex;
+        align-items: flex-start;
+        > div:first-child {
+            width: calc(100% - 170px);
+            overflow: hidden;
+            word-break: break-word;
+            text-overflow: ellipsis;
+            &.exds-OperationStep-breadcrumb > .row {
+                > div:first-child {
+                    .exds-operationContainer-label {
+                        padding-left: 0;
+                    }
+                }
+                > div { 
+                    > div {
+                        display: inline-block;
+                    }
+                }
+            }
+        }
+        > div:last-child {
+            flex: 1 1 auto; 
+            .row {
+                justify-content: flex-end;
+                .exds-operationContainer-buttons {
+                    margin-right: 4px;
+                }
+                .exds-operationContainer-statusIcon {
+                    flex: 1;
+                    max-width: 50px;
+                    > div {
+                        width: auto;
+                        img {
+                            margin-left: auto;
+                            margin-right: auto;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .complete-btn {
+        margin: 2px 8px 4px 4px;
+    }
+
+    .exds-OperationStep-breadcrumb > div {
+        padding-left: 16px;
+    }
+
+    .exds-OperationName {
+        padding-left: 0;  
+    }
+
+    .exds-stepName {
+        padding-left: 4px;  
+    }
+
+    .exds-description {
+        padding-left: 4px;  
+    }
+    
+    .footer.mx-layoutgrid {
+        height: $exds-operationContainer-footer-height;
+        margin-top: 8px;
+    }
+
+    @mixin exds-operationContainer-button-img {
+        img {
+            width: 24px;
+            height: 24px;
+            margin-bottom: 2px;
+            filter: invert(49%) sepia(97%) saturate(350%) hue-rotate(150deg) brightness(86%) contrast(85%);
+        }
+    }
+
+    .exds-operationContainer-fullScreen-buttons {
+        height: 32px;
+        width: 32px;
+        margin: 4px;
+
+        button {
+            margin-left: auto;
+            margin-right: auto;
+            padding: 2px;
+            height: 32px;
+            width: 32px;
+
+            @include exds-operationContainer-button-img;
+        }
+    }
+
+    .exds-operationContainer-buttons {
+        height: 32px;
+        width: 32px;
+        margin: 4px 8px 4px 4px;
+        padding: 0px;
+        @include exds-operationContainer-button-img;
+
+        &.disabled {
+            img {
+                filter: invert(55%) sepia(0%) saturate(0%) hue-rotate(158deg) brightness(94%) contrast(82%);;
+            }
+        }
+        &.disabled:hover,
+        &.disabled:active {
+            filter: none;
+        }
+    }
+
+    .exds-operationContainer-statusIcon {
+        > div {
+            height: $exds-operationContainer-container-height;
+            width: $exds-operationContainer-container-height;
+            img {
+                height: 24px;
+                width: 24px;
+                margin: 8px;
+            }
+        }
+    }
+
+    &.selected {
+        border: 2px solid #3296B9;
+    }
+
+    &:hover {
+        box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.3);    
+    }
+}
+
+.exds-specification-accordion {
+    @include widget-accordion-group-section;
+
+    .widget-accordion-group-header {
+        .accordion-header-content {
+            .accordion-header-status-image img {
+                margin-right: 16px;
+            }
+        }
+    }
+}
+
+.exds-operationContainer-layout {
+    height: 100%;
+    padding-left: 0px;
+    padding-right: 0px;
+
+    .exds-operationContainer-layout > div.row {
+        margin-left: 0px;
+        margin-right: 0px;
+      }
+
+    .exds-operationContainer-layout > div.row > div.col {
+        padding-left: 0px;
+        padding-right: 0px;
+      }
+}
+
+.containerGalleryOperationContainer {
+    height: calc(100vh - 96px);
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    .widget-gallery-items {
+        overflow-y: hidden; //remove double vertical scrollbar
+    }
+}
+
+.exds-operationContainer-mainContainer {
+    position: relative;
+
+    &.completed {
+        input, button, textarea, select, img.mx-image {
+            pointer-events: none;
+            cursor: not-allowed;
+        }
+
+        input, textarea, select, button {
+            background-color: $exds-operationContainer-completed-color;
+        }
+
+        .exds-operationContainer-fullScreen-buttons button {
+            pointer-events: auto !important;
+            cursor: auto !important;
+        }
+
+        .exds-operationContainer-completeIndicator {
+            height: 32px;
+            width: 32px;
+            margin: 4px;
+            padding: 0px;
+
+            img {
+                width: 24px;
+                height: 24px;
+                margin: 4px;
+            }
+        }
+
+        div.widget-accordion-group-header-button, section.widget-accordion-group {
+            background: $exds-operationContainer-completed-color !important;
+        }
+    }
+
+    &.failed {
+        input, button, img.mx-image {
+            pointer-events: none;
+            cursor: not-allowed;
+        }
+
+        input, button {
+            background-color: $exds-operationContainer-failed-color;
+        }
+
+        .exds-operationContainer-fullScreen-buttons button {
+            pointer-events: auto !important;
+            cursor: auto !important;
+        }
+
+        div.widget-accordion-group-header-button, section.widget-accordion-group {
+            background: $exds-operationContainer-failed-color !important;
+        }
+    }
+
+
+    .widget-accordion-group-header-button {
+        pointer-events: none;
+
+        .widget-accordion-group-header-button-icon {
+            pointer-events: visible;
+        }
+
+        .mx-button:not(.disabled) {
+            pointer-events: visible;
+        }
+    }
+
+    .switch-autoconsume-container {
+        height: 40px;
+        display: flex;
+        flex-direction: row-reverse;
+        padding: 0 12px 6px 12px;
+        .switch-autoconsume {
+            &.form-group.no-columns {
+                width: 80px;
+                margin-bottom: 0;
+            }
+        }
+        label {
+            font-size: 12px;
+            font-weight: 400;
+            padding-right: 12px;
+            margin-top: 8px;
+        }
+    }
+
+}
+
+.exds-operationContainer-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    display: none;
+    z-index: 2;
+
+    &.light-gray {
+        display: block;
+        opacity: 0.4;
+        background-color: #F0F0F0;
+        top: $exds-operationContainer-container-height;
+        height: calc(100% - $exds-operationContainer-container-height);
+    }
+
+    &.dark-gray {
+        display: block;
+        opacity: 0.4;
+        background-color: #CDCDCD;
+        top: 0px;
+        height: 100%;
+    }
+
+    &.light-gray-selected {
+        display: block;
+        opacity: 0.6;
+        background-color: #F0F0F0;
+        top: $exds-operationContainer-container-height + 4;
+        height: calc(100% - $exds-operationContainer-container-height - 4px);
+        width: calc(100% - 4px);
+        margin-top: -3px;
+        margin-left: 2px;
+    }
+
+    &.dark-gray-selected {
+        display: block;
+        opacity: 0.6;
+        background-color: #CDCDCD;
+        top: 0px;
+        width: calc(100% - 4px);
+        height: calc(100% - 4px);
+        margin: 2px;
+    }
+}
+
+.exfn-content-canvas:has(.exfn-floating-user-info:not(.hidden)) {
+    .layout-grid-column-operationList {
+        .containerGallery .widget-gallery .infinite-loading {
+            max-height: calc(100vh - 196px) !important;
+        }
+    }
+    .layout-grid-column-operationContainer {
+        height: calc(100vh - 132px);
+     }
+    .layout-grid-column-documentViewer {
+        height: calc(100vh - 132px);
+    }
+    .exfn-floating-user-info {
+        width: calc(100% - 56px);
+        margin-left: 0;
+        margin-right: auto;
+    }
+}

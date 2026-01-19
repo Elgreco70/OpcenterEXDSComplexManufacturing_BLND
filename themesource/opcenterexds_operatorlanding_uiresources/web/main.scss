@@ -1,0 +1,30 @@
+@import  '../../../theme/web/custom-variables.scss'; 
+
+/* Common */
+@import 'common';
+
+/* Layouts */
+@import '../web/layouts/operator-landing';
+@import '../web/layouts/operator-terminal-operation-list';
+@import '../web/layouts/operator-terminal-operation-container';
+
+/* Widgets */
+@import '../web/widgets/search-command-bar';
+@import '../web/widgets/side-panels';
+@import '../web/widgets/data-grid';
+
+/* Components */
+@import '../web/components/vertical-command-bar';
+@import '../web/components/to-be-consumed-materials';
+@import '../web/components/to-be-used-tools';
+@import '../web/components/work-instructions';
+@import '../web/components/document-viewer';
+@import '../web/components/quality-inspections';
+@import '../web/components/non-conformances';
+@import '../web/components/notes';
+@import '../web/components/change-packages';
+@import '../web/components/routing';
+@import '../web/components/add-documents';
+@import '../web/components/npa';
+@import '../web/components/scrap';
+@import '../web/components/part-program';

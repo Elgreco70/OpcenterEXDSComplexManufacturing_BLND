@@ -1,0 +1,36 @@
+@import '../../../../../theme/web/custom-variables';
+
+.automationDataStatus{
+    .automationFieldsDataStatus {
+        .row div {     
+            border-bottom-width: 1px;
+            border-bottom-style: solid;
+            border-bottom-color: rgb(206, 208, 211);
+        }
+        
+        .row div label {
+            font-size: $exfn-normal-font-size;
+            font-weight: $exfn-bold; 
+            color: #464646;
+        }
+    }
+
+    .automationDataStatusHeader {
+        background-color:rgb(220, 220, 220);
+        .row div {
+            border-style: solid;
+            border-width: 2px;
+            border-color:rgb(206, 208, 211);
+        }
+        
+        .row div label {
+            font-size: $exfn-normal-font-size; 
+            font-weight: $exfn-bold; 
+            color: #464646;
+        }
+    }
+}
+
+.automationCheckBox > div{
+    padding-left:0 !important;
+}

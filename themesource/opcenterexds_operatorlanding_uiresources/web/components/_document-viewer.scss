@@ -1,0 +1,163 @@
+
+.layout-grid-column-documentViewer {
+    max-width: 450px;
+    height: calc(100vh - 100px);
+
+    &.expanded {
+        max-width: 100%;
+    }
+
+    .container-doc-viewer-expand-collapse-icons {
+        margin: 0;
+        position: absolute;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 102;
+        top: calc(50vh + 60px);
+        position: fixed;
+        right: 475px;
+
+        img {
+            height: 34px;
+            width: 34px;
+        }
+    }
+
+    .document-viewer-helper-dataView {
+        height: 100%;
+        .mx-dataview-content{
+            height: 100%;
+        }
+    }
+
+    .document-viewer {
+        height: 100%;
+        .mx-dataview-content {
+            height: 100%;
+            .mx-dataview {
+                height:100%;
+                width: 100%;  
+            }
+        }
+        .document-viewer-header {
+            > .row {
+                margin-left: 0;
+                margin-right: 0;
+                div:first-child {
+                    padding-right: 0;
+                    > div {
+                        overflow: hidden;
+                    }
+                }
+                div:last-child {
+                    padding: 0;
+                }
+            }
+        }
+        .list-view-details {
+            height: calc(100% - 40px);
+            > div:last-child {
+                overflow-y: auto;
+                height: calc(100% - 35px);
+            }
+            .document-icon-column {
+                padding:0px;
+                display:flex;
+            }
+            .selected-document {
+                background-color: #CDE6EB;
+                &:hover {
+                    background-color: #BEDFE6; 
+                }
+            }
+            ul li:not(:has(.selected-document)):hover {
+                background-color: #DAECF0;
+            }
+        }
+
+        .mx-name-listView1 {
+            .mx-listview-empty{
+                display: none;
+            }
+        }
+
+        .exfn-document-viewer {
+            .button { 
+                min-width: 60px;
+            }
+            .doc-content {
+                height: calc(100% - 155px) !important;
+                &.hide-doc-content {
+                    display: none;
+                }
+            }
+            .selected-document {
+                background-color: #CDE6EB;
+                &:hover {
+                    background-color: #BEDFE6; 
+                }
+            }
+            .doc-carousel-container {
+                height: 115px;
+                > div:last-child {
+                    height: 80px;
+                    .widget-carousel {
+                        height: 80px;
+                        .swiper-slide {
+                            align-items: center;
+                            flex-direction: column;
+                            width: 80px !important;
+                            margin-left: 0;
+                            margin-right: 0px !important;
+                            img {
+                                max-height: 40px !important;
+                                max-width: 40px !important;
+                            }
+                            &:hover {
+                                background-color: #DAECF0;
+                            }
+                            &:has(.selected-document) { 
+                                background-color: #CDE6EB;
+                            }
+                            &:has(.selected-document):hover { 
+                                background-color: #BEDFE6;
+                                .selected-document {
+                                    background-color: #BEDFE6; 
+                                }
+                            }
+                            .filename-container {
+                                height: 35px;
+                                overflow: hidden;
+                                p {
+                                    margin-top: 2px;
+                                    font-size: 10px;
+                                    word-break: break-all;
+                                    padding: 3px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .swiper-button-prev, .swiper-button-next {
+                color: #005F87;
+                &.swiper-button-disabled {
+                    display: none;
+                }
+            }
+            .exfn-viewer-3d-internal-container{
+                height: calc(100vh - 140px) !important;
+                .viewer-preview {
+                    width: 449px !important;
+                    height: calc(100% - 115px) !important;
+                }
+            }           
+        } 
+    }
+
+    .video-canvas {
+        .video-element{
+            width: 100%;
+        }
+    }
+}

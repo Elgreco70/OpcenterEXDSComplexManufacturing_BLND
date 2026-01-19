@@ -1,0 +1,398 @@
+.exds-non-conformance-failure-gallery {
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 300px) !important;
+    }
+}
+
+.exds-non-conformance-gallery {
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 500px) !important;
+    }
+}
+
+.exds-non-conformance-gallery-wo {
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 530px) !important;
+    }
+}
+
+.exds-non-conformance-gallery-equipTool {
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 470px) !important;
+    }
+}
+
+.exds-non-conformance-page {
+    //class assigned to all SelectedBadge Snippets & referred to behaviour of proper Snippet
+    .selectedFailureBadge,
+    .selectedDocumentBadge,
+    .selectedMTUBadge {
+        padding: 16px;
+        .coloredCircle {
+            height: 16px;
+            width: 16px;
+            padding: 0px;
+            margin-left: 4px;
+            margin-top: 3.5px;
+            border-radius: 100%;
+            border: none;
+        }
+    }
+
+    //classes assigned to each section & panel of NonConformancePage
+    .sectionContainer {
+        padding: 8px;
+
+        .selectedFailureBadge,
+        .selectedDocumentBadge,
+        .selectedMTUBadge {
+            padding: 16px 0;
+        }
+
+        .Tag {
+            max-width: 350px;
+        }
+
+        //class assigned to title in each section of NonConformancePage
+        .sectionTitleHeader {
+            width: 100%;
+            height: 32px;
+            padding-left: 12px;
+            background: $exds-information-bar-background-color 0% 0% no-repeat padding-box;
+            border: 1px solid $exds-information-bar-border-color;
+            border-radius: 2px;
+            margin-bottom: 4px;
+            h5 {
+                padding-top: 6px;
+                font-size: $exds-normal-font-size;
+                line-height: $exds-normal-line-height;
+            }
+        }
+
+        //(1) class assigned to FailureBrowser Snippet
+        .failureBrowser {
+            .breadCrumb {
+                height: 32px;
+                padding-left: 0;
+                display: flex;
+                align-items: baseline;
+                padding-right: 8px; 
+
+                .widget-gallery-items {
+                    display: flex !important;
+                    padding: 0;
+                    overflow: hidden;
+                    .widget-gallery-item {
+                        display: flex !important;
+                        align-items: center;
+                        a {
+                            font-weight: bold;
+                            padding-left: 0px;
+                            font-size: 12px;
+                            padding: 6px 8px;
+                        }
+                        img {
+                            height: 8px;
+                            width: 8px;
+                        }
+                    }
+                }
+                .parent-label {
+                    font-size: 12px;
+                    padding-left: 5px;
+                }
+            }
+        }
+
+        //(2) class assigned to NonConformanceInfo Snippet
+        .nonConformanceInfo {
+            padding: 8px;
+            padding-top: 0;
+            .labelNC {
+                padding-top: 4px;
+                font-size: 12px;
+                margin-bottom: 2px;
+                font-weight: 600;
+                .col-md {
+                    padding-left: 8px;
+                    padding-right: 8px;
+                }
+                .bluestar {
+                    color: #005F87;
+                }
+            }
+
+            .inputNC {
+                input,
+                select,
+                .form-control {
+                    font-size: $exds-normal-font-size;
+                    line-height: $exds-normal-line-height;
+                    height: $exds-operationList-contextBar-search-height;
+                }
+                input {
+                    height: $exds-operationList-contextBar-search-height;
+                    max-height: $exds-operationList-contextBar-search-height;
+                }
+                select.form-control {
+                    height: $exds-operationList-contextBar-search-height;
+                    min-height: $exds-operationList-contextBar-search-height;
+                    padding: 0px 12px 0px 12px;
+                }
+                .mx-textbox,
+                .mx-referenceselector,
+                .mx-textarea {
+                    margin-bottom: 8px;
+                    padding-left: 8px;
+                    padding-right: 8px;
+                }
+            }
+            .selectedFailureBadge,
+            .selectedDocumentBadge,
+            .selectedMTUBadge {
+                padding: 16px 0;
+            }
+            .row:has(.widget-gallery) {
+                > div {
+                    padding: 8px;
+                }
+            }
+        }
+
+        //(3) class assigned to NonConformanceDocuments Snippet
+        .nonConformanceDocuments {
+            padding-top: 4px;
+
+            .widget-gallery {
+                .widget-gallery-content.infinite-loading {
+                    max-height: calc(100vh - 280px);
+                }
+
+                .widget-gallery-filter {
+                    display: flex;
+
+                    button {
+                        padding-top: 4px;
+                        padding-bottom: 4px;
+                    }
+                }
+            }
+
+
+        }
+
+        //(4) class assigned to NonConformanceSummary Snippet
+        .nonConformanceSummary {
+            padding-top: 12px;
+            height: 80vh;
+
+            .col-md {
+                padding-left: 8px;
+                padding-right: 8px;
+                label, span {
+                    font-size: 12px;
+                    word-wrap: break-word;
+                } 
+                label {
+                    font-weight: 400;
+                }
+                span {
+                    font-weight: 600;
+                }
+                .mx-layoutgrid {
+                    padding-left: 24px;
+                    padding-right: 24px;
+                }
+                .NCSummaryTitle {
+                    margin-bottom: 8px;
+                    background-color: #F0F0F0;
+                    height: 40px;
+                    h5 {
+                        padding-left: 16px;
+                        padding-top: 12px;
+                        margin: 0px;
+                        font-size: 12px;
+                    }
+                }
+            }
+        }
+    }
+
+    .dropdown-list li {
+        height: $exds-operationList-contextBar-height;
+        font-size: $exds-normal-font-size;
+        line-height: $exds-normal-line-height;
+    }
+
+    .exds-wizard {
+        .mx-dataview-content {
+            overflow-x: hidden !important;
+        }
+    }
+
+    .wizard-step {
+        clear: left;
+        height: 36px;
+        margin-left: 10px;
+
+        .wizard-step-circle {
+            width: 36px;
+            height: 36px;
+            line-height: 36px;
+            border-radius: 50%;
+            font-size: 18px;
+            color: rgb(70, 70, 70);
+            text-align: center;
+            background: rgb(230, 230, 230);
+            float: left;
+
+            .mx-image-viewer img {
+                @include vertical-center;
+                position: relative;
+                top: 18px;
+            }
+        }
+
+        .wizard-step-label {
+            @include vertical-center;
+            position: relative;
+            margin-left: 10px;
+        }
+
+        &.selected {
+            .wizard-step-circle {
+                background: rgb(35, 135, 170);
+                color: #ffffff;
+            }
+
+            .wizard-step-label {
+                color: rgb(35, 135, 170);
+            }
+        }
+
+        &.completed {
+            .wizard-step-circle {
+                background: rgb(10, 155, 0);
+                color: #ffffff;
+
+                .mx-image-viewer img {
+                    filter: invert(99%) sepia(0%) saturate(0%) hue-rotate(40deg) brightness(108%) contrast(100%); //set white color to the svg
+                }
+            }
+
+            .wizard-step-label {
+                color: rgb(10, 155, 0);
+            }
+
+
+        }
+    }
+
+    .wizard-step:nth-child(1) {
+        margin-top: 10px;
+    }
+
+    .wizard-step:last-of-type {
+        margin-bottom: 20px;
+    }
+
+    .wizard-vertical-line {
+        width: 6px;
+        height: 100%;
+        min-height: 100px;
+        background: rgb(230, 230, 230);
+        margin: 0px 0px 0px 25px;
+
+        &.completed {
+            background: rgb(10, 155, 0);
+        }
+    }
+}
+
+//move in other css
+.footerButtons {
+    display: flex;
+    flex-direction: row-reverse;
+    z-index: 0;
+
+    button {
+        padding-bottom: 7px;
+        padding-top: 7px;
+        padding-right: 15px;
+        padding-left: 15px;
+        font-size: 14.4px;
+    }
+}
+
+.exds-non-conformance-panel {
+    width: 60% !important;
+    top: calc((100vh - 650px) / 2) !important;
+    margin-top: 5px;
+    height: 650px !important;
+    left: 20% !important;
+
+    //based on the same class in the exds-non-conformance-page
+    .nonConformanceInfo {
+        padding: 24px;
+        padding-top: 4px;
+
+        .labelNC {
+            padding-top: 8px;
+            font-size: 12px;
+            margin-bottom: 2px;
+            font-weight: 600;
+            .col-md {
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+            .bluestar {
+                color: #005F87;
+            }
+        }
+        .inputNC {
+            input {
+                font-size: $exds-normal-font-size;
+                line-height: $exds-normal-line-height;
+                height: $exds-operationList-contextBar-search-height;
+                max-height: $exds-operationList-contextBar-search-height;
+            }
+            .mx-textbox,
+            .mx-referenceselector {
+                margin-bottom: 8px;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+        }
+    }
+
+    &.wide {
+        width: 50% !important;
+    }
+
+    .modal-content>.modal-body {
+        overflow: hidden;
+        .mx-placeholder>.mx-dataview>.mx-dataview-content {
+            height: 458px !important;
+            padding: 0px;
+            padding-top: 2px;
+        }
+    }
+
+    .nc-select-form-control {
+
+        select {
+            min-height: 32px;
+            padding: 0px;
+        }
+    }
+}
+
+.ncDocument-panel-popup {
+   &.exds-sidePanel.modal-dialog .mx-placeholder > div > .mx-dataview > .mx-dataview-content {    
+        height: 450px !important;
+
+        .widget-gallery-content.infinite-loading {
+            max-height: 380px !important;
+        }
+    }
+}

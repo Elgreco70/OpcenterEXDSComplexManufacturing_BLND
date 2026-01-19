@@ -1,0 +1,120 @@
+
+.vertical-command-bar {
+    height: 100%;
+    width: 56px !important;
+    background: #f0f0f0;
+
+    .exds-verticalCommandBar-container {
+        margin-top: 8px;
+        overflow: hidden;  
+        .exds-button-disabled {
+            pointer-events: none;
+            img {
+                -webkit-filter: invert(69%) sepia(3%) saturate(7%) hue-rotate(318deg) brightness(99%) contrast(92%);
+                filter: invert(69%) sepia(3%) saturate(7%) hue-rotate(318deg) brightness(99%) contrast(92%);
+            }
+            label, p {
+                color: #aaa;
+            }
+            a {
+                cursor: not-allowed;
+                pointer-events: none;
+            }
+        } 
+        .exds-verticalCommandBar-divider {
+            height: 2px;
+            width: calc(100% - 10px);
+            background-color: #dcdcdc;
+            margin-left: 5px;
+            margin-top: 4px;
+            margin-bottom: 4px;
+        }
+        .exds-verticalCommandBar-first-divider {
+            height: 3px;
+            width: 100%;
+            background-color: #dcdcdc;
+            margin-bottom: 8px;
+        }
+        .exds-verticalCommandBar-label {
+            color: #1E1E1E;
+            text-decoration: none;
+            font-family: 'Segoe UI',Arial;
+            font-size: 10px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 12px;
+            margin: 0;
+        }
+        .exds-verticalCommandBar-icon-container {
+            text-align: center;
+            min-height: 48px;
+            max-height: 56px;
+            height: auto;
+            a {
+                padding-bottom: 0;
+                padding-top: 1px;
+            }
+            img {
+                height: 24px; 
+                width: 24px;
+            }
+        }
+        .exds-verticalCommandBar-icon-container:hover {
+
+            background-color: #CDE6EB;
+        }
+    }
+    .side-toolbar-section:first-child + .side-toolbar-section {
+        border: none;
+    }
+}
+
+.vertical-command-bar-more {
+    height: 224px !important;
+    width: 180px !important;
+    right: 64px !important;
+    box-shadow: none;
+
+    .modal-header {
+        display: none;
+    }
+
+    .modal-body {
+        overflow: hidden;
+        background: #ffffff;
+        box-shadow: 8px 8px 16px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .closeButton_Panel_VerticalCommandBarMore {
+        display: none;
+    }
+
+    .exds-verticalCommandBar-container {
+        .exds-verticalCommandBar-icon-container {
+            display: flex;
+            align-items: center;
+            justify-content: left;
+            flex-wrap: nowrap;
+            height: 32px;
+            min-height: 32px;
+            max-height: 32px;
+            padding: 8px 12px;
+
+            a {
+                padding-right: 6px;
+                padding-left: 6px;
+            }
+            label, p {
+                text-align: left;
+            }
+        }
+    }
+
+    &.details {
+        top: 374px !important;
+    }
+
+    &.landing {
+        top: 458px !important;
+    }
+}

@@ -1,0 +1,265 @@
+@import '../../../../theme/web/custom-variables';
+
+.exds-part-program {
+    > :first-child {
+        height: calc(100% - 120px);
+    }
+}
+
+.part-program-grid{
+   height: calc(100vh - 200px) !important; 
+}
+
+.partprogramHistory{
+        height: calc(100vh - 200px) !important;   
+                > .widget-datagrid-content {
+            height: 100%;
+            .widget-datagrid-grid.table {   
+                &.infinite-loading {
+                    max-height: calc(100% - 48px) !important;
+                }
+            }        
+        }
+}
+
+.no-data-container-img {
+    height: 48px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 1;
+}
+
+.no-data-container-p {
+    margin-top: 12px;
+    font-size: 17.3px;
+    color: #6E6E6E;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.no-data-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.part-program-snippet-label-container{
+    display: flex;
+    gap: 5px;
+    padding-left: 30px;
+    margin: 10px;
+}
+
+.part-program-snippet-label-container-text{
+   white-space: nowrap
+}
+
+.part-program-details-content{
+    min-height: 100px;
+    max-height: calc(100% - 160px);
+    text-align: left;
+    margin-left: 20px;
+    margin: 0px auto;
+    align-items: left;
+}
+
+
+.label-is-transferring {
+    color: #1e1e1e;
+    font-size: 12px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    margin-bottom: 0px;
+    height: 100%;
+    width: 100%;
+    text-align: left;
+}
+
+
+.element-tree-bold {
+    margin-left: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    
+}
+
+.element-tree {
+    margin-left: 8px;
+    font-size: 12px;
+    
+
+}
+
+.exds-treePartProgram-container {
+  height: 100%;
+
+}
+
+.dnc-content {
+    display: flex;    
+    border: solid 1px #dcdcdc;
+    border-radius: 2px;
+
+    .dnc-tree-content {
+        width: 450px;
+        border-right: solid 1px #dcdcdc;
+
+        .header-section {
+            height: 40px;
+            border-bottom: solid 1px #dcdcdc;
+            background-color: #f0f0f0;
+
+            p {
+                font-size: $exfn-normal-font-size;
+                font-weight: 600;
+                color: #464646;
+                padding-left: 10px;
+                padding-top: 10px;
+            }
+        }
+
+        .siemens-advanced-tree {
+            overflow: hidden;
+            padding: 8px 4px;
+
+            .ant-tree-treenode {
+                >span.ant-tree-node-content-wrapper {
+                    padding: 2px 6px;
+                    border-radius: 12px;
+
+                    &:hover {
+                        background-color: #daecf0;
+                    }
+
+                    span.ant-tree-title {
+                        font-size: $exfn-normal-font-size;
+                        line-height: 18px;
+                        font-weight: 600;
+                        word-break: break-word;
+                    }
+                }
+            }
+
+            .tree-item {
+                display: flex;
+
+                >div.dot {
+                    height: 16px;
+                    min-width: 16px;
+                    border-radius: 100%;
+                    margin-top: 1px;
+                }
+
+                >span {
+                    margin-left: 6px;
+                }
+            }
+        }
+    }
+
+    .dnc-table-content {
+        height: calc(100vh - 178px);
+        width: calc(100% - 450px);
+
+        .header-section {
+            height: 40px;
+            border-bottom: solid 1px #dcdcdc;
+            background-color: #f0f0f0;
+
+            p {
+                font-size: $exfn-normal-font-size;
+                font-weight: 600;
+                color: #464646;
+                padding-left: 10px;
+                padding-top: 10px;
+            }
+        }
+        .mx-dataview-content {
+            padding: 0;
+ 
+        }
+    }
+
+    .expand-collapse-container {
+        position: absolute;
+        z-index: 3;
+        top: calc(50vh + 10px);
+        left: 242px;
+
+        img {
+            cursor: pointer;
+            height: 34px;
+        }
+    }
+
+    &.collapsed {
+        .dnc-tree-content {
+            visibility: hidden;
+            width: 0;
+
+            .siemens-advanced-tree {
+                visibility: hidden;
+
+                .ant-tree-treenode {
+                    display: none;
+                }
+            }
+        }
+
+        .dnc-table-content {
+            width: 100%;
+        }
+
+        .expand-collapse-container {
+            left: 4px;
+        }
+    }
+
+    &.expanded {
+        .dnc-tree-content {
+            visibility: visible;
+            width: 450px;
+
+            .siemens-advanced-tree {
+                visibility: visible;
+
+                .ant-tree-treenode {
+                    display: flex;
+                }
+            }
+        }
+
+        .dnc-table-content {
+            width: calc(100% - 250px);
+        }
+
+        .expand-collapse-container {
+            left: 382px;
+        }
+    }
+}
+
+.container {
+      display: flex;
+      flex-direction: column;
+       height: 100vh;
+    }
+
+    .top-div, .bottom-div {
+      height: 200px;
+      flex-shrink: 0;
+    }
+
+    .top-div {
+      background-color: lightblue;
+    }
+
+    .bottom-div {
+      background-color: lightgreen;
+    }

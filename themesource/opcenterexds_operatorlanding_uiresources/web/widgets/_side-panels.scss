@@ -1,0 +1,247 @@
+
+.pause-reason-container, 
+.pause-reason-equipment-container {
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 280px) !important;
+    }
+}
+.pause-reason-equipment-container {
+    margin-top: 12px;
+}
+
+.start-panel-container {
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 275px) !important;
+    }
+}
+
+.hold-reason-container {
+    .notes-container {
+        width: 100%;
+        margin-bottom: 12px;
+        .notes-text-box {
+            margin: 0;
+            padding: 0;
+        }
+        label {
+            font-size: $exds-medium-font-size;
+        }
+    }
+    .widget-gallery-content.infinite-loading {
+        max-height: calc(100vh - 355px) !important;
+    }
+}
+
+.hold-reason-text,
+.pause-reason-text {
+    margin-top: 12px;
+}
+
+//class of the Go To Details Panel 
+.exds-go-to-details-panel {
+    .mx-dataview-content
+    {
+        padding: 8px !important;
+        //class of the Go To Details Information Bar (Warning)
+        .GTDInformationBar {
+            background: $exds-information-bar-background-color 0% 0% no-repeat padding-box;
+            border: 1px solid $exds-information-bar-border-color;
+            margin-bottom: 4px;
+        
+            .informationIcon {
+                display: flex;
+                justify-content: center;
+
+                img{
+                    min-width: 16px;
+                }
+            }
+
+            h5 {
+                font-size: $exds-normal-font-size;
+                line-height: $exds-normal-line-height;
+                margin-top: 4px;
+                margin-bottom: 4px;
+            }
+        }
+
+        .widget-gallery-content.infinite-loading {
+            max-height: calc(100vh - 240px);
+        }
+    }
+}
+
+.exds-start-and-complete-panel {
+    label {
+        font-size: 14.4px;
+        margin: 0;
+    }
+
+    .separator {
+        margin-top: 12px;
+        margin-bottom: 12px;
+        border-bottom: 1px solid #dcdcdc;
+    }
+
+    .oneContainer{
+        .widget-gallery-content.infinite-loading {
+            max-height: calc(100vh - 270px)!important;
+        }
+    }
+
+    .twoContainer {
+        height: 50%;
+        .widget-gallery-content.infinite-loading {
+            max-height: calc(100vh - 100vh/2 - 160px) !important;
+        }
+        &.flexible {
+            height: calc(50% + 90px);
+            .widget-gallery-content.infinite-loading {
+                max-height: calc(100vh - 100vh/2 - 180px) !important;
+            }
+        }
+        &.secondContainer {
+            margin-top: 12px;
+            .widget-gallery-content.infinite-loading {
+                max-height: calc(100vh - 100vh/2 - 160px)!important;
+            }
+            &.flexible {
+                height: calc(50% - 90px);
+                .widget-gallery-content.infinite-loading {
+                    max-height: calc(100vh - 100vh/2 - 240px)!important;
+                }
+            }
+        }
+    }
+
+    .flexible-qty-details-container {
+        display: flex;
+        flex-flow: nowrap;
+        padding-bottom: 6px;
+        .flexible-qty-details {
+            padding-right: 16px;
+            label, span {
+                font-size: 12px;
+            }
+            span {
+                padding-left: 4px;
+            }
+        }
+        &.serialized {
+            padding-bottom: 0;
+        }
+    }
+
+    .exds-switch-container {
+        display: flex;
+        flex-direction: row-reverse;
+        flex-grow: 1;
+        height: 24px;
+        label {
+            font-size: 12px;
+        }
+        .form-group.no-columns {
+            margin: 0;
+            padding-right: 4px;
+        }
+    }
+
+    .serial-generator-container {
+        display: flex;
+        height: 65px;
+        > div {
+            display: flex;
+            flex-grow: 1;
+            > div {
+                flex-grow: 1;
+                .form-group.no-columns {
+                    flex-grow: 1;
+                    padding: 0;
+                    margin: 0 0 8px 0;
+                }
+            }
+        }
+        label {
+            font-size: 12px;
+            margin-bottom: 0;
+        }
+        .generate-serial-container {
+             .input-text-qty-container {
+                 display: flex;
+                 height: 32px;
+                .sn-text-input {
+                    width: 80%;
+                }
+                .sn-qty-input {
+                    width: 20%;
+                }
+                .error {
+                    input {
+                        border: solid 1px #dc0000 !important;
+                    }
+                }
+             }
+             .or-separator {
+                padding: 10px 5px 0 5px;
+            }
+            .info-label {
+                background: #E3FAFF;
+            }
+        }
+        .inline-button {
+            height: 32px;
+            width: 32px;
+            margin: 24px 8px 4px 4px;
+            padding: 0px;
+
+            img {
+                width: 24px;
+                height: 24px;
+                margin: 3px auto 0 auto;
+                filter: invert(49%) sepia(97%) saturate(350%) hue-rotate(150deg) brightness(86%) contrast(85%);
+            }
+        }
+    }
+
+    &.batch-production {
+        .qty-container {
+            margin-bottom: 14px;
+        }
+        .oneContainer {
+            .widget-gallery-content.infinite-loading {
+                max-height: calc(100vh - 400px)!important;
+            }
+            .flexible-production {
+                .widget-gallery-content.infinite-loading {
+                    max-height: calc(100vh - 365px)!important;
+                }
+            }
+        }
+    }
+    .exfn-data-grid {        
+        .widget-datagrid-content {
+            &.infinite-loading {
+                max-height: calc(100vh - 225px) !important;
+            }
+        }
+    } 
+    &.exds-sidePanel.modal-dialog.complete-batch-production .mx-placeholder > div > .mx-dataview > .mx-dataview-content {
+        padding: 8px 16px 16px 16px;
+    }
+    &.exds-sidePanel.modal-dialog.complete-batch-production {
+        .commandBar-container.exds-operationList-commandBar {
+            > div.row {
+                width: 100%;
+                > div {
+                    padding-left: 0;
+                }
+            }
+        }
+    }
+}
+
+.exfn-sidePanel {
+    .mx-dataview-controls .btn {
+        font-size: 14.4px;
+    }
+}

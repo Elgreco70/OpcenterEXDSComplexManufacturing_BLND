@@ -1,0 +1,284 @@
+/* SPECIFICATION GRID */
+.ToolGridLayout{
+    padding-left: 24px;
+    padding-right: 8px;
+    .table {
+        .th {
+            padding: 0px;     
+        }
+    }
+    input {
+        width: 100%;
+    }
+    .widget-datagrid-content.sticky-table-container.infinite-loading {
+        margin-bottom: 0;
+    }
+    .column-header {
+        padding: 8px;
+        margin: 0px !important;
+        span {
+            margin-bottom: 8px;
+        }
+    }
+    .exds-validation-image {
+		position: absolute;
+		top: -28px;
+		right: 24px;
+        margin-right: -15px;
+        margin-top: 36px;
+	}
+
+    .exds-validation-image-qty {
+        position: absolute;
+		top: -28px;
+		right: 24px;
+        margin-right: -5px;
+        margin-top: 36px;
+    }
+
+    .inline-error {
+        background: #FBEEED 0% 0% no-repeat padding-box;
+        box-shadow: 0px 3px 6px #0000004D;
+        border: 1px solid #E38984;
+        opacity: 1;
+    }
+
+    .opacity {
+        display: none;
+    }
+
+    img:hover + h6 {
+        bottom: -15px;
+        display: block;
+        background: #FBEEED 0% 0% no-repeat padding-box;
+        box-shadow: 0px 3px 6px #0000004D;
+        border: 1px solid #E38984;
+        padding: 3px;
+        position: absolute;
+        overflow: visible !important;
+        float: none;
+    }
+
+    .has-error .alert{
+        bottom: -15px;
+        display: block;
+        background: #FBEEED 0% 0% no-repeat padding-box;
+        box-shadow: 0px 3px 6px #0000004D;
+        border: 1px solid #E38984;
+        padding: 3px;
+        position: absolute;
+        overflow: visible !important;
+        float: none;
+    }
+
+    .infinite-loading {
+      overflow-y: hidden !important;
+     }
+
+    .form-group {
+        margin-bottom: 0px;
+    }
+
+    .btn {
+        padding: 0px;
+    }
+
+    .mx-layoutgrid{
+        padding: 0px 2px;
+        
+    }    
+   
+    .history-btn {
+        text-align: center;
+        img {
+            filter: invert(16%) sepia(69%) saturate(3982%) hue-rotate(183deg) brightness(97%) contrast(101%);
+        }
+    }
+
+    .usage-duration-container {
+        width: 130px;
+        span {
+            position: absolute;
+            top: 5px;
+        }
+    }
+    .usage_count {
+       span {
+            position: absolute;
+            top: 8px;
+            padding-left: 6px;
+        }
+    }
+
+    .usage-duration-container, .usage_count {
+        .col {
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+       .mx-textbox.form-group.no-columns {
+            margin: 0;
+            padding: 0;
+            > input {
+                width: 100%; 
+                height: 32px;
+                text-align: center;
+                padding: 0;
+            }
+       }    
+    }
+
+    .mx-name-TimesToBeUsed, .mx-name-TimesToBeUsed1{
+        flex-direction: unset !important;
+    }
+
+    .RemainingQty {
+        display: inline-block;
+        margin-top: 6px;
+    }
+    
+    .usage_count > .row { 
+        &:nth-child(2) {
+            margin-top: 8px;
+       }
+    }
+
+    .mx-name-ToBeConsMatNP_QtytoAssemble {
+        padding-right: 3px !important;
+    }
+
+    .remainingCount {
+        padding-left: 3px;
+    }
+
+    .ActualToolUsedOnToBeUsedTimes{
+        margin-right: 15px;
+        margin-left: -15px;
+    }
+
+    .mx-name-ToolUsageDuration{
+         width: 88px;
+         height: 32px;
+         text-align: center;
+         padding: 4px;
+    }
+    
+    .table .tr .td {
+        height: 50px;
+        align-items: center;
+        &.align-column-right {
+            .td-custom-content {
+                text-align: right;
+                z-index: 2;
+            }
+        }
+    }
+
+    .exds-operationContainer-buttons {  
+        display: contents;    
+        margin: 0px 8px 0px 4px;
+        padding: 0px;
+     }
+
+    .entity-picker1 {
+        .SelectToolBtn {
+            height: 36px;
+            width: 40px;
+            padding: 0;
+            background: transparent;
+            border: none;
+            margin-top: -59px;
+            margin-left: calc(100% - 40px);
+        }
+        .mx-name-Select_Tool {
+            margin-top: 16px;
+        }     
+        .mx-name-InputToolNId{
+            display: inline;
+        }
+    }
+}
+
+.complete-background{
+    .td {
+        background-color: $exfn-specification-completed-background-color;
+    }
+}
+
+.partial-background{
+    .td {
+        background-color: $exfn-specification-partial-background-color;
+    } 
+}
+
+.exfn-data-grid {   
+    padding: 0;
+    .commandBar-container {
+        label {
+            font-size: 12px;
+        }
+        > .row {
+            margin: 0;
+        }
+        .widget-selection-helper {
+            padding-top: 6px;
+            float: right;
+            cursor: pointer;
+        }
+        .commandBar-label-container {
+            padding-top: 8px;
+            label {
+                font-weight: 400;
+            }
+            span {
+                font-weight: 600;
+                padding-left: 6px;
+            }
+        }
+    }
+    .widget-datagrid-content {
+        .table {
+            .widget-datagrid-grid-head, widget-datagrid-grid-body.table-content {
+                width: 100%;
+                .th .column-header {
+                    align-items: center;
+                }
+                .td > .td-custom-content {
+                    flex-grow: unset;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+            }
+        }
+    } 
+    .form-group.no-columns{
+        margin: 0;
+        padding: 0;
+    }
+    .td {
+        padding-top: 11px;
+    }
+    .td .td-custom-content {
+        .data-grid-input-qty {
+            .indicator {
+                height: 32px;
+                width: 16px;
+                margin-top: -32px;
+                margin-left: 140px;
+
+                img {
+                    height: 24px;
+                    padding-top: 7px;
+                }
+            }
+            &.error {
+                input, input:focus, input:hover {
+                    border: solid 1px #dc0000 !important;
+                    background: rgba(220, 0, 0, 0.25) 0% 0% no-repeat padding-box;
+                }
+            }
+        }
+    }
+    &.widget-datagrid.widget-datagrid-selection-method-click .tr.tr-force-selection .td {
+        background-color: #cde6eb;
+    }
+}

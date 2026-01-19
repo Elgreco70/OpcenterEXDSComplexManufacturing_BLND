@@ -1,0 +1,195 @@
+
+.exds-materials-accordion {
+	&.white-background>.widget-accordion-group>.widget-accordion-group-header>div.widget-accordion-group-header-button.widget-accordion-group-header-button-clickable {
+		background-color: $exfn-specification-initil-background-color;
+	}
+
+	&.green-background>.widget-accordion-group>.widget-accordion-group-header>div.widget-accordion-group-header-button.widget-accordion-group-header-button-clickable {
+		background-color: $exfn-specification-completed-background-color;
+	}
+
+	&.yellow-background .widget-accordion-group {
+		background-color: $exfn-specification-partial-background-color;     
+	}
+
+	.exds-tobeconsumedmaterials-inputerror {
+		input {
+			border: 1px solid #DC0000;
+			background-color: #fbe5e5;
+			border-radius: 2px;
+		}
+	}
+
+	h6.exds-validation-message {
+		color: #dc0000;
+		font-weight: 500;
+		font-size: 12px;
+		display: flex;
+	}
+
+	.exds-validation-image {
+		position: absolute;
+		top: -28px;
+		right: 12px;
+	}
+
+	.exds-tobeconsumedmaterials-disabledtextbox {
+		background-color: #f0f0f0;
+		border: none;
+		height: 30px;
+		width: 100%;
+		border-radius: 3px;
+	}
+
+	.exds-material-accordion-area-history {
+		padding-top: 8px;
+
+		.no-columns input[disabled],
+		.form-control.disabled {
+			border: none;
+			height: 32px;
+			border-color: $form-input-disabled-color;
+			background-color: $form-input-bg-disabled;
+			padding-top: 7px;
+			padding-bottom: 7px;
+		}
+
+		.exds-material-history-btn {
+			text-align: center;
+			font-size: 12px;
+			font-weight: 600;
+
+			img {
+				height: 16px;
+				width: 16px;
+				margin-right: 4px;
+				filter: invert(16%) sepia(69%) saturate(3982%) hue-rotate(183deg) brightness(97%) contrast(101%);
+			}
+
+			a {
+				padding-top: 2px;
+				padding-bottom: 2px;
+			}
+		}
+	}
+
+	.customDataViewNoVertScroll .mx-layoutgrid {
+		height: auto;
+	}
+
+	.exds-material {
+		.material-input-area {
+			padding: 8px 0px 8px 18px;
+
+			.material-reference {
+				input {
+					border: none;
+					height: 32px;
+					border-color: #aaaaaa;
+					background-color: #f0f0f0;
+					padding-top: 7px;
+					padding-bottom: 7px;
+				}
+			}
+
+			.widget-gallery-item {
+				> div {
+					height: auto;
+				}
+			}
+
+			&.prekit-area {
+				.widget-gallery-item {
+					padding-bottom: 5px;
+				}
+
+				.prekit-material-buttons {
+					margin: 0px 4px 4px 4px;
+				}
+
+				.prekit-validation-icons {
+					margin-top: -25px;
+					margin-left: calc(100% - 23px);
+				}
+
+				.input-with-validation {
+					input {
+						padding-right: 25px;
+					}
+				}
+
+				.prekitted-tobevalidated-container {
+					margin-top: 8px;
+				}
+
+				.prekit-validation-container {
+					.prekit-validation-message {
+						color: #dc0000;
+						font-weight: 500;
+						font-size: 12px;
+					}
+
+				}
+			}
+			&:has(.alert.alert-danger) {
+				.exds-validation-image {
+					display: none;
+				}
+			}
+		}
+
+		.uom-alignment {
+			padding-left: 0;
+			display: flex;
+			line-height: 30px;
+		}
+
+		.command-btn {
+			text-align: right;
+			padding-left: 0;
+			padding-right: 0;
+
+			button {
+				margin-top: 0;
+			}
+			
+			.multiple-command-btn {
+				margin-right: 4px;
+			}
+		}
+
+		.accordion-area.white-background .disabled {
+			filter: none;
+		}
+	}
+
+	.alignedTextinDisableBox {
+		padding-top: 7px;
+		padding-bottom: 7px;
+		padding-right: 12px;
+		padding-left: 12px;
+	}
+
+	&.exds-alternative-material {
+		.widget-accordion-group-header>div.widget-accordion-group-header-button.widget-accordion-group-header-button-clickable {
+			padding-left: 16px;
+		}
+
+		.alignedTextinDisableBox {
+			display:flex;
+			padding-top: 7px;
+			padding-bottom: 7px;
+			padding-right: 12px;
+			padding-left: 12px;
+		}
+	}
+
+	&.exds-specification-accordion {
+		div.form-group {
+			padding-right: 2px;
+			input {
+				padding: 6px 3px 6px 6px;
+			}
+		}
+	}
+}

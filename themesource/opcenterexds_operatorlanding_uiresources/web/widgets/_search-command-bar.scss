@@ -1,0 +1,99 @@
+
+.exfn-headerBar-container {
+    height: 74px;
+    padding: 5px 12px;
+    box-shadow: 0px 3px 6px $exfn-headerBar-container-shadow-color;
+    &.operator-terminal {
+        height: 48px;
+        max-height: 96px;
+        background: #f0f0f0;
+        padding: 4px 8px;
+        padding-bottom: 0px;
+        border-bottom: 3px solid rgba(0,0,0,.3);
+    }
+    .search-bar {
+        span {
+            font-size: $exds-normal-font-size;
+        }
+    }
+    .form-control {
+        font-size: $exds-normal-font-size;
+    }
+    .labels {
+        margin: 0;
+    }
+    .magnifying-glass-icon {
+        margin-left: -30px;
+        a {
+            padding: 2px 6px;
+        }
+    }   
+    a.exfn-headerBar-value {
+        font-weight: 700;
+        color: #005F87;
+    }
+}
+
+.search-header-bar-textbox {
+    padding: 0px !important;
+    input {
+        padding: 6px;
+        padding-left: 8px;
+        padding-right: 30px;
+        background-color: #ffffff;
+        color: #000000;
+        text-overflow: ellipsis;
+        border-color: $exfn-input-border-color;
+    }
+    .search-header-bar-container-textbox {
+        width: 100%;
+        div {
+            padding: 0px;
+            div {
+                padding: 0px;
+
+                div {
+                    padding: 0px;
+                }
+            }
+        }
+    }
+    .dropdown-triggerer-wrapper {
+        input {
+            border: none;
+        }
+        button {
+            margin-top: 1px;
+        }
+    }
+}
+
+.search-header-bar-button {
+    min-height: 32px;
+    max-height: 32px;
+    min-width: 88px;
+    border-radius: 2px;
+    padding: 0 8px;
+    margin-top: 24px;
+    margin-left: 8px;
+    outline: none !important;
+    letter-spacing: 0px;
+    background-color: #fff;
+    font-size: $exds-normal-font-size;
+    box-shadow: 0px 1px 2px #0000004D;
+    &:hover {
+        background: #D9E7ED 0% 0% no-repeat padding-box;
+        box-shadow: 0px 3px 6px #0000004D;
+        border: 1px solid #005F87;
+    }
+    &:focus {
+        background: #FFFFFF 0% 0% no-repeat padding-box;
+        box-shadow: 0px 1px 2px #0000004D;
+        border: 2px solid #0F789B;
+    }
+    &:active {
+        background: #BFD7E1 0% 0% no-repeat padding-box;
+        box-shadow: 0px 1px 2px #0000004D;
+        border: 1px solid #005F87;
+    }
+}

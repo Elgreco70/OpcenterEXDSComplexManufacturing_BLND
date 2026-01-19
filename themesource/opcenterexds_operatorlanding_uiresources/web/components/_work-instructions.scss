@@ -1,0 +1,54 @@
+.WI-accordion {
+    @include widget-accordion-group-section;
+    padding: 0 0 0 16px;
+
+    .widget-accordion-group-header {
+        .accordion-header-content {
+            padding: 10px 16px 10px 8px;
+            h5 {
+                padding-left: 0;
+            }
+        }
+    }
+
+    .exfn-WI-actions-container {
+        padding-top: 0;
+        > div {
+            padding: 0;
+            .exds-operationContainer-buttons {
+                margin-right: 0;
+            }
+        }
+    }
+    .WI-section-accordion .WI-step .WI-step-content > 
+        .row > div li > .mx-dataview > .mx-dataview-content > 
+            .mx-layoutgrid .row > div {
+        padding-left: 8px;
+    }
+    .ex-fn-custom-placeholder-container {
+        .ex-fn-custom-placeholder {
+            overflow: hidden;
+            height: 16px;
+            width: calc(100% - 40px);
+            top: 7px;
+        }
+        &.datetime-picker .ex-fn-custom-placeholder {
+            top: -15px;
+            text-align: right;
+            &:hover {
+                visibility: visible;
+            }
+        }
+    } 
+    .datetime-picker-container {
+        .Textbox-DataCollector {
+            &.form-group.no-columns {
+                padding-right: 0;
+            }
+        }
+    }
+}
+
+.refresh-container {
+    text-align: right;
+}

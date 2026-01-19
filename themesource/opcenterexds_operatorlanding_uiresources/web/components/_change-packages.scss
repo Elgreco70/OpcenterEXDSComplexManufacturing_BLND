@@ -1,0 +1,51 @@
+
+
+//class of the Change Package Panel
+.exds-change-package-panel {
+     width: 420px !important;
+
+    //class of the Change Package Information Bar (Warning)
+    .CPInformationBar {
+        background: $exds-information-bar-warning-background-color 0% 0% no-repeat padding-box;
+        border: 1px solid $exds-information-bar-warning-border-color;
+        border-radius: 2px;
+    
+        .informationIcon {
+            display: flex;
+            justify-content: center;
+            margin-top: 12px;
+            padding-left: 12px;
+            img {
+                min-width: 16px;
+            }
+        }
+
+        h5 {
+            font-size: $exds-normal-font-size;
+            line-height: $exds-normal-line-height;
+            font-weight: 400;
+            margin-top: 4px;
+            margin-bottom: 4px;
+        }
+    }
+    
+    //class of the Change Package Summary Title
+    .CPSummaryTitle {
+        margin-top: 12px;
+        margin-bottom: 2px;
+        font-size: 12px
+    }
+
+    //class of the Change Package Summary Notes Textarea
+    .form-horizontal .form-group.no-columns:not(.label-after) {
+        flex-direction: row!important;
+        padding: 0;
+        margin: 0;
+    
+        textarea {
+            font-size: $exds-normal-font-size;
+            line-height: $exds-normal-line-height;
+            max-height: 675px;
+        }
+    }
+}
